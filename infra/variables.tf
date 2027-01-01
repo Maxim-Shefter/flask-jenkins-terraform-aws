@@ -47,7 +47,7 @@ variable "app_instance_type" {
 variable "github_repo_url" {
   description = "Public Git URL that the Jenkins job checks out."
   type        = string
-  default     = "https://github.com/maxyana84-lab/flask-jenkins-terraform-aws.git"
+  default     = "https://github.com/Maxim-Shefter/flask-jenkins-terraform-aws.git"
 }
 
 variable "github_branch" {

@@ -6,7 +6,7 @@ configures itself as code, and every push to `main` is linted, tested, built int
 **Docker** image, pushed to **ECR** and rolled out with a **zero-downtime blue/green deploy**
 behind an Application Load Balancer.
 
-[![CI](https://github.com/maxyana84-lab/flask-jenkins-terraform-aws/actions/workflows/ci.yml/badge.svg)](https://github.com/maxyana84-lab/flask-jenkins-terraform-aws/actions/workflows/ci.yml)
+[![CI](https://github.com/Maxim-Shefter/flask-jenkins-terraform-aws/actions/workflows/ci.yml/badge.svg)](https://github.com/Maxim-Shefter/flask-jenkins-terraform-aws/actions/workflows/ci.yml)
 
 ## What CI verifies
 
